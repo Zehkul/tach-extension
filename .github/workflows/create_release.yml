@@ -41,7 +41,7 @@ jobs:
     # Official-repo releases only. Successful CI push/dispatch on master, or manual dispatch.
     # Forks skip this job (CI already gates artifact upload the same way).
     if: >
-      github.repository == 'Kareadita/tach-extension' &&
+      github.repository == 'Zehkul/tach-extension' &&
       (github.event_name == 'workflow_dispatch' ||
        (github.event_name == 'workflow_run' &&
         github.event.workflow_run.conclusion == 'success' &&
